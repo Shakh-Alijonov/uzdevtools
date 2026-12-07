@@ -1,61 +1,25 @@
-# 🛠️ UzDevTools
+# UzDevTools
 
-**Free online tools for developers, creators, and everyday tasks.**
+Free browser-based utilities for images, PDFs, developers, text, generators and calculators.
 
-UzDevTools is a collection of useful online tools designed to make everyday tasks easier. Convert files, edit images, format text, generate useful data, and more — all in one place.
+**Website:** https://shakh-alijonov.github.io/uzdevtools/
 
-🌐 **Website:** https://shakh-alijonov.github.io/uzdevtools/
+## Project structure
 
----
+- `index.html` — application shell
+- `css/style.css` — shared styles
+- `js/app.js` — application logic, translations and existing tools
+- `tools/` — independent tool modules (OCR is in `tools/image/ocr.js`)
+- `assets/` — images and icons
 
-## ✨ Features
+## OCR
 
-- 🖼️ **Image Tools** — Compress, convert, resize, and enhance images.
-- 📄 **PDF Tools** — Merge, split, and convert PDF files.
-- 💻 **Developer Tools** — Useful utilities for coding and development.
-- 📝 **Text Tools** — Format, analyze, and transform text.
-- 🔄 **Converters** — Convert various formats quickly and easily.
-- 🧮 **Calculators** — Handy calculators for everyday use.
-- 🎨 **Generators** — Create useful data and digital assets.
-- ⭐ **Favorites** — Save your frequently used tools.
-- 🕘 **Recently Used** — Quickly access your recent tools.
-- 🌍 **Multilingual Interface** — English, Russian, and Uzbek.
+Image to Text uses Tesseract.js in the browser. The OCR engine and language data are downloaded from a CDN when the tool is first used. Recognition quality depends on image clarity and language model availability.
 
----
+## Deploy
 
-## 🔒 Privacy
+Upload the complete folder contents to the root of the GitHub Pages repository, preserving folder names. Do not upload only `index.html`.
 
-UzDevTools aims to make tools simple and accessible.
+## Privacy
 
-Whenever possible, file processing happens directly in your browser, so files don't need to be uploaded to a server.
-
----
-
-## 🚀 Technologies
-
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
----
-
-## 📱 Access
-
-UzDevTools works in modern web browsers and is designed to be accessible on desktop and mobile devices.
-
----
-
-## 💡 Mission
-
-Our mission is to provide simple, fast, and accessible tools that help people get things done without unnecessary complexity.
-
----
-
-## 📄 License
-
-This project is currently maintained as an independent project.
-
----
-
-**Made with ❤️ by Shakh**
+Most utilities process data locally in the browser. External libraries may be downloaded from CDNs. The OCR tool processes the selected image in the browser; it does not upload the image to an UzDevTools server.
